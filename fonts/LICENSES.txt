@@ -1,0 +1,10 @@
+Fonts bundled with the Claude meter.
+
+Fraunces-latin.ttf
+  Fraunces by Undercase Type. SIL Open Font License 1.1. Converted from WOFF2 to TTF with fontTools, no glyph changes.
+
+MapleMono-NF-Regular.ttf
+  Maple Mono by subframe7536. SIL Open Font License 1.1.
+  The NF build adds Nerd Fonts glyphs, which are MIT licensed (github.com/ryanoasis/nerd-fonts).
+
+Full OFL text: https://openfontlicense.org
